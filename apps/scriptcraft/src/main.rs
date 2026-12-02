@@ -8,6 +8,7 @@
 //! folder. `--control <port>` (or `SCRIPTCRAFT_CONTROL_PORT`) starts a localhost JSON-lines
 //! control server; every request carries the key the app writes to
 //! `<data>/control-key.local-<port>` (see docs/control-protocol.md).
+#![cfg_attr(all(target_os = "windows", not(debug_assertions)), windows_subsystem = "windows")]
 #![deny(clippy::unwrap_used, clippy::expect_used, clippy::panic, clippy::unimplemented, clippy::todo, clippy::unreachable)]
 
 mod control_server;

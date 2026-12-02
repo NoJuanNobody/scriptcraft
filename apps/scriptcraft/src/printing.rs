@@ -256,9 +256,9 @@ impl PrintHost for SystemPrint {
                 for _ in 0..copies {
                     let mut c = powershell();
                     if job.printer.is_some() {
-                        c.arg("Start-Process -FilePath $env:SC_PRINT_FILE -Verb PrintTo -ArgumentList ('\"' + $env:SC_PRINTER + '\"') -WindowStyle Hidden");
+                        c.arg("Start-Process -FilePath $env:SC_PRINT_FILE -Verb PrintTo -ArgumentList ('\"' + $env:SC_PRINTER + '\"')");
                     } else {
-                        c.arg("Start-Process -FilePath $env:SC_PRINT_FILE -Verb Print -WindowStyle Hidden");
+                        c.arg("Start-Process -FilePath $env:SC_PRINT_FILE -Verb Print");
                     }
                     c.env("SC_PRINT_FILE", &path).env("SC_PRINTER", job.printer.as_deref().unwrap_or(""));
                     runs.push(c);

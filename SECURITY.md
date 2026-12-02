@@ -41,6 +41,20 @@ Only the latest release and the `main` branch receive security fixes.
 - CI runs formatting, `clippy -D warnings`, tests, an asset check and a layering check on every push
   and weekly, to catch breakage from new dependencies.
 
+## Antivirus false positives on Windows
+
+Release binaries are built directly from this open-source repository by GitHub Actions
+([`.github/workflows/release.yml`](.github/workflows/release.yml)) with `unsafe_code = "forbid"`
+enforced across the workspace. Because unsigned Rust desktop binaries link standard Win32 input
+APIs (via `winit` / `eframe`), some heuristic antivirus engines (e.g. Kaspersky) may occasionally
+flag `scriptcraft.exe` as a false positive.
+
+To verify a release binary:
+
+1. Check its SHA-256 digest against `SHA256SUMS.txt` on the GitHub Release page (or verify the
+   GitHub build provenance attestation with `gh attestation verify <archive> --repo NoJuanNobody/scriptcraft`).
+2. Or build locally from source with `cargo build --release -p scriptcraft`.
+
 ## Disclosure
 
 I will credit reporters in the release notes unless you prefer to stay anonymous.

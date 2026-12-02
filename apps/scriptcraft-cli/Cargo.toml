@@ -14,3 +14,7 @@ scriptcraft-doc = { workspace = true }
 scriptcraft-engine = { workspace = true }
 scriptcraft-mcp = { workspace = true }
 serde_json = { workspace = true }
+
+[build-dependencies]
+# VERSIONINFO and application manifest for scriptcraft-cli.exe; build.rs only uses it on Windows.
+winresource = "0.1"

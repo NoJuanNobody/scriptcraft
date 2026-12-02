@@ -22,6 +22,10 @@ getrandom = { workspace = true }
 # SIGTERM / SIGINT / SIGHUP: save a recovery copy and remove the control key before exiting.
 ctrlc = { version = "3.5", features = ["termination"] }
 
+[build-dependencies]
+# Icon, VERSIONINFO and application manifest for scriptcraft.exe; build.rs only uses it on Windows.
+winresource = "0.1"
+
 [target.'cfg(target_os = "macos")'.dependencies]
 # Turn off winit's default macOS menu: its Quit item calls `terminate:` directly, skipping the
 # unsaved-changes prompt. Without it, Cmd+Q reaches the app as a normal shortcut (ui.quit).
