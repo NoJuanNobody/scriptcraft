@@ -36,7 +36,7 @@
   <img alt="Runs on macOS, Windows, Linux and the web" src="https://img.shields.io/badge/runs%20on-macOS%20%C2%B7%20Windows%20%C2%B7%20Linux%20%C2%B7%20Web-3b5bdb?style=flat-square">
   <img alt="License: MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-2b47b5?style=flat-square">
   <img alt="Agent-drivable over MCP" src="https://img.shields.io/badge/agents-MCP%20%C2%B7%20CLI-3b5bdb?style=flat-square">
-  <a href="https://github.com/NoJuanNobody/scriptcraft/releases/latest"><img alt="Version 0.5.0" src="https://img.shields.io/badge/version-0.5.0-6f8cff?style=flat-square"></a>
+  <a href="https://github.com/NoJuanNobody/scriptcraft/releases/latest"><img alt="Version 0.5.1" src="https://img.shields.io/badge/version-0.5.1-6f8cff?style=flat-square"></a>
 </p>
 
 <br>
@@ -59,7 +59,7 @@
 
 ## Downloads
 
-Pre-built binaries for **v0.5.0** are available on [GitHub Releases](https://github.com/NoJuanNobody/scriptcraft/releases/latest):
+Pre-built binaries for **v0.5.1** are available on [GitHub Releases](https://github.com/NoJuanNobody/scriptcraft/releases/latest):
 
 - **macOS (Universal — Apple Silicon & Intel):** Download [`scriptcraft-macos-universal.zip`](https://github.com/NoJuanNobody/scriptcraft/releases/latest/download/scriptcraft-macos-universal.zip), extract, and open `ScriptCraft.app` (`scriptcraft-cli` is included alongside it).
 - **Windows (x64):** Download [`scriptcraft-windows-x64.zip`](https://github.com/NoJuanNobody/scriptcraft/releases/latest/download/scriptcraft-windows-x64.zip), extract the ZIP, and run `scriptcraft.exe` (`scriptcraft-cli.exe` included). See [docs/windows-setup.md](docs/windows-setup.md) for detailed instructions and troubleshooting.
