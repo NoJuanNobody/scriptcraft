@@ -1,3 +1,15 @@
+# ScriptCraft v0.5.1 Release Notes
+
+**ScriptCraft v0.5.1** is a maintenance and release-hardening update across **Windows (x64)**, **macOS (Universal)**, **Linux (x86_64)**, and **Web (WebAssembly)** that resolves Windows antivirus false positives (#59) and adds cryptographic build provenance attestations to all release artifacts.
+
+## What's Fixed in v0.5.1 (PR #60, Fixes #59)
+- **Windows GUI subsystem:** Release builds of `scriptcraft.exe` now target `windows_subsystem = "windows"` instead of the console subsystem.
+- **Embedded Windows PE metadata:** Both `scriptcraft.exe` and `scriptcraft-cli.exe` now embed `VERSIONINFO`, a 64×64 application icon (`.ico`), and an `asInvoker` Windows application manifest via `winresource` (enforced in release builds).
+- **Removed AV-triggering PowerShell flag:** Dropped `-WindowStyle Hidden` from the Windows print helper (`Start-Process`), eliminating the static heuristic trigger in `.rdata`.
+- **Release provenance & optional Authenticode signing:** All release archives now publish GitHub Build Provenance Attestations (`actions/attest-build-provenance@v2`) alongside `SHA256SUMS.txt`, with optional Authenticode signing support in the release workflow and verification docs in `SECURITY.md`.
+
+---
+
 # ScriptCraft v0.5.0 Release Notes
 
 **ScriptCraft v0.5.0** is the first full multi-platform release of ScriptCraft, bringing together milestones **v0.1 through v0.5** into pre-built packages for **macOS (Universal)**, **Windows (x64)**, **Linux (x86_64)**, and the **Web (WebAssembly)**.
